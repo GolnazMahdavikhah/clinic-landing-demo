@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clinique Horizon Santé – Chiropratique et physiothérapie (démo)</title>
+  <meta name="description" content="Démo : page d'accueil bilingue d'une clinique de santé fictive, optimisée pour le SEO local, mobile et accessible.">
+  <link rel="canonical" href="https://golnazmahdavikhah.github.io/clinic-landing-demo/">
+  <meta property="og:title" content="Clinique Horizon Santé (démo)">
+  <meta property="og:description" content="Page d'accueil bilingue FR/EN optimisée pour le SEO local.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Clinique Horizon Santé (demo)",
+    "description": "Fictional clinic used as a portfolio demo.",
+    "address": {"@type": "PostalAddress", "addressLocality": "Longueuil", "addressRegion": "QC", "addressCountry": "CA"},
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "08:00", "closes": "20:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "16:00"}
+    ],
+    "medicalSpecialty": ["Chiropractic", "PhysicalTherapy"],
+    "availableLanguage": ["French", "English"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+  <div class="demo-banner" role="note" data-i18n="banner">Projet de démonstration : clinique fictive, créée pour mon portfolio.</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#">Horizon<span>Santé</span></a>
+      <nav aria-label="Menu principal">
+        <ul class="nav">
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#equipe" data-i18n="navTeam">Équipe</a></li>
+          <li><a href="#faq" data-i18n="navFaq">FAQ</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1 data-i18n="heroTitle">Bouger mieux, vivre sans douleur</h1>
+        <p data-i18n="heroText">Chiropratique, physiothérapie et massothérapie à Longueuil. Nouveaux patients bienvenus, rendez-vous en ligne en 2 minutes.</p>
+        <a class="btn" href="#contact" data-track="hero_cta" data-i18n="heroCta">Prendre rendez-vous</a>
+      </div>
+    </section>
+
+    <section id="services" class="wrap">
+      <h2 data-i18n="servicesTitle">Nos services</h2>
+      <div class="cards">
+        <article class="card"><h3 data-i18n="s1">Chiropratique</h3><p data-i18n="s1t">Évaluation complète et ajustements pour le dos, le cou et les articulations.</p></article>
+        <article class="card"><h3 data-i18n="s2">Physiothérapie</h3><p data-i18n="s2t">Réadaptation après une blessure, une chirurgie ou un accident.</p></article>
+        <article class="card"><h3 data-i18n="s3">Massothérapie</h3><p data-i18n="s3t">Massages thérapeutiques avec reçus pour assurances.</p></article>
+      </div>
+    </section>
+
+    <section id="equipe" class="band">
+      <div class="wrap stats">
+        <div><strong>9</strong><span data-i18n="st1">professionnels</span></div>
+        <div><strong>2</strong><span data-i18n="st2">cliniques</span></div>
+        <div><strong>FR · EN</strong><span data-i18n="st3">service bilingue</span></div>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap">
+      <h2 data-i18n="faqTitle">Questions fréquentes</h2>
+      <details><summary data-i18n="q1">Ai-je besoin d'une prescription ?</summary><p data-i18n="a1">Non, vous pouvez prendre rendez-vous directement.</p></details>
+      <details><summary data-i18n="q2">Les soins sont-ils couverts par mon assurance ?</summary><p data-i18n="a2">La plupart des assurances privées couvrent ces soins. Vous recevez un reçu après chaque visite.</p></details>
+      <details><summary data-i18n="q3">Combien dure la première visite ?</summary><p data-i18n="a3">Environ 45 minutes, incluant l'évaluation.</p></details>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2 data-i18n="contactTitle">Prendre rendez-vous</h2>
+      <form id="bookForm" novalidate>
+        <label><span data-i18n="fName">Nom</span><input name="name" required autocomplete="name"></label>
+        <label><span data-i18n="fEmail">Courriel</span><input name="email" type="email" required autocomplete="email"></label>
+        <label><span data-i18n="fService">Service</span>
+          <select name="service">
+            <option data-i18n="s1">Chiropratique</option>
+            <option data-i18n="s2">Physiothérapie</option>
+            <option data-i18n="s3">Massothérapie</option>
+          </select>
+        </label>
+        <label><span data-i18n="fSource">Comment nous avez-vous connus ?</span>
+          <select name="source">
+            <option value="google">Google</option>
+            <option value="instagram">Instagram</option>
+            <option value="facebook">Facebook</option>
+            <option value="referral" data-i18n="ref">Recommandation</option>
+          </select>
+        </label>
+        <button class="btn" type="submit" data-i18n="fSubmit">Envoyer</button>
+        <p id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p data-i18n="footer">Démo portfolio par Golnaz Mahdavikhah, réalisée avec l'aide d'outils d'IA (Claude). Aucune vraie clinique.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
